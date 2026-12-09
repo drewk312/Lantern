@@ -61,25 +61,13 @@ To update, open Lantern's settings and tap **Lantern** (the version row). If the
 <a name="setup"></a>
 ## Setup
 
-### Search server (required for search)
+### Search server (built in)
 
-Lantern does not come with a search server. Charts, genres and series work without one; searching for files needs one.
+Search works out of the box: Lantern 1.0.4 and later come with a search server built in. Nothing to set up.
 
-Make a text file called `server.txt` with your server's address on one line, for example:
+This is the developer's personal server, shared for free. Please don't scrape it or hammer it with scripts. Anyone who abuses it loses access.
 
-```
-https://search.example.com
-```
-
-Put it in one of these places:
-
-- Kindle: `extensions/lantern/server.txt`
-- Kobo: `.adds/lantern/server.txt`
-- Any device: `server.txt` inside the `lantern.koplugin` folder
-
-All three survive plugin updates.
-
-Restart KOReader. Until a server is set, the Files tab says *no search server set* and tells you where the file goes.
+Running your own Lantern-compatible server? Put its address on one line in `server.txt` (Kindle: `extensions/lantern/`, Kobo: `.adds/lantern/`) and restart KOReader. Most people don't need this. Other apps' addresses, like Aidoku source lists, won't work there.
 
 ### Your book server (optional)
 
@@ -87,7 +75,7 @@ If you run Calibre's content server or another OPDS catalog, open Lantern's sett
 
 ### TorBox (optional)
 
-To download through your TorBox account, put your TorBox API key in `torbox.key` next to `server.txt` (`extensions/lantern/` on Kindle, `.adds/lantern/` on Kobo), or add it in Lantern's settings. Keep this key private.
+To download through your TorBox account, put your TorBox API key in a file called `torbox.key` in `extensions/lantern/` on Kindle or `.adds/lantern/` on Kobo, or add it in Lantern's settings. Keep this key private.
 
 <a name="faq"></a>
 ## Questions
@@ -105,9 +93,9 @@ Lantern runs on KOReader on a jailbroken Kindle or a Kobo. It is tested most on 
 </details>
 
 <details>
-<summary><b>Search says "no search server set".</b></summary>
+<summary><b>Search says "no search server set" or "Error 405".</b></summary>
 <br />
-Add <code>server.txt</code> as shown in <a href="#setup">Setup</a>, then restart KOReader.
+Update Lantern (Settings, tap the Lantern version row, Install), then restart KOReader. If you made a <code>server.txt</code>, delete it: it replaces the built-in server.
 </details>
 
 <details>
