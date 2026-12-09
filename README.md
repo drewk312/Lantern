@@ -2,7 +2,7 @@
 
 # Lantern
 
-**A full-screen book, manga and comics store for KOReader on a jailbroken Kindle.**
+**A full-screen book, manga and comics store for KOReader on a jailbroken Kindle or a Kobo.**
 
 <sub><a href="#features">Features</a> &nbsp;·&nbsp; <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#setup">Setup</a> &nbsp;·&nbsp; <a href="#faq">Questions</a></sub>
 
@@ -46,11 +46,13 @@
 <a name="install"></a>
 ## Install
 
-You need a jailbroken Kindle with [KOReader](https://github.com/koreader/koreader) installed.
+You need [KOReader](https://github.com/koreader/koreader) on a jailbroken Kindle or a Kobo.
 
 1. Download `lantern.koplugin.zip` from the [latest release](https://github.com/drewk312/Lantern/releases/latest).
 2. Unzip it. You get a folder called `lantern.koplugin`.
-3. Plug in your Kindle and copy that folder into `koreader/plugins/`.
+3. Plug in your e-reader and copy that folder into KOReader's plugins folder:
+   - Kindle: `koreader/plugins/`
+   - Kobo: `.adds/koreader/plugins/` (`.adds` is a hidden folder, so turn on hidden files to see it)
 4. Restart KOReader.
 5. Open the top menu and tap **Lantern**.
 
@@ -69,10 +71,13 @@ Make a text file called `server.txt` with your server's address on one line, for
 https://search.example.com
 ```
 
-Put it in either place:
+Put it in one of these places:
 
-- `extensions/lantern/server.txt` (recommended: it survives plugin updates)
-- `koreader/plugins/lantern.koplugin/server.txt`
+- Kindle: `extensions/lantern/server.txt`
+- Kobo: `.adds/lantern/server.txt`
+- Any device: `server.txt` inside the `lantern.koplugin` folder
+
+All three survive plugin updates.
 
 Restart KOReader. Until a server is set, the Files tab says *no search server set* and tells you where the file goes.
 
@@ -82,7 +87,7 @@ If you run Calibre's content server or another OPDS catalog, open Lantern's sett
 
 ### TorBox (optional)
 
-To download through your TorBox account, put your TorBox API key in `extensions/lantern/torbox.key`, or add it in Lantern's settings. Keep this key private.
+To download through your TorBox account, put your TorBox API key in `torbox.key` next to `server.txt` (`extensions/lantern/` on Kindle, `.adds/lantern/` on Kobo), or add it in Lantern's settings. Keep this key private.
 
 <a name="faq"></a>
 ## Questions
@@ -96,7 +101,7 @@ Yes. No ads, no tracking, nothing to unlock.
 <details>
 <summary><b>Does it work on other e-readers?</b></summary>
 <br />
-Lantern is built and tested for KOReader on a jailbroken Kindle. Other KOReader devices are untested.
+Lantern runs on KOReader on a jailbroken Kindle or a Kobo. It is tested most on Kindle; Kobo reports are welcome. Other KOReader devices should work but are untested.
 </details>
 
 <details>
@@ -108,7 +113,7 @@ Add <code>server.txt</code> as shown in <a href="#setup">Setup</a>, then restart
 <details>
 <summary><b>Where do I report a bug?</b></summary>
 <br />
-In <a href="https://github.com/drewk312/Lantern/issues">GitHub Issues</a>. Say which Kindle and KOReader version you use, what you did and what happened. Never paste your TorBox key or server address.
+In <a href="https://github.com/drewk312/Lantern/issues">GitHub Issues</a>. Say which e-reader and KOReader version you use, what you did and what happened. Never paste your TorBox key or server address.
 </details>
 
 <details>
